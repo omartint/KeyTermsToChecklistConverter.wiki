@@ -31,3 +31,8 @@ The application supports multiple source and target terms. Enter the term at the
 ```
 Insert a vertical bar (|) as the first character and then insert space + vertical bar + space between terms.
 
+## Changes introduced in the application
+
+* 2021-03-05. Changes for specific term regardless of options selected in the application:
+  * If the length of the source or target term is no more than 3 characters, the match whole word checkbox is enabled for that term.
+  * If ther source or target term is all uppercase, the case-sensitive checkbox is enabled for that term.
